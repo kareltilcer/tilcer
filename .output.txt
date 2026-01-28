@@ -1,0 +1,1264 @@
+Dockerfile                      package.json
+build                           src
+frontend-personal-svelte        static
+node_modules                    svelte.config.js
+package-lock.json               vite.config.js
+./build:
+404.html        _app            favicon.png     index.html
+./build/_app:
+env.js          immutable       version.json
+./build/_app/immutable:
+assets  chunks  entry   nodes
+./build/_app/immutable/assets:
+2.C_FG2rl8.css
+./build/_app/immutable/chunks:
+-zwe8ugI.js     DG02rlCV.js     DoOiqFeq.js
+B8-cgTr-.js     DeKUMG78.js     MC0tYMKW.js
+./build/_app/immutable/entry:
+app.CDXKxbNB.js         start.DdDZ_2EY.js
+./build/_app/immutable/nodes:
+0.Cj-FzxhP.js   1.Dqc5Zl30.js   2.Ckz3Chxi.js
+./frontend-personal-svelte:
+src
+./frontend-personal-svelte/src:
+lib
+./frontend-personal-svelte/src/lib:
+components
+./frontend-personal-svelte/src/lib/components:
+Login.svelte
+./node_modules:
+@esbuild                es-errors               mime-db
+@jridgewell             es-object-atoms         mime-types
+@polka                  es-set-tostringtag      mri
+@rollup                 esbuild                 mrmime
+@standard-schema        esm-env                 ms
+@sveltejs               esrap                   nanoid
+@types                  fdir                    picocolors
+acorn                   follow-redirects        postcss
+aria-query              form-data               proxy-from-env
+asynckit                fsevents                readdirp
+axios                   function-bind           rollup
+axobject-query          get-intrinsic           sade
+call-bind-apply-helpers get-proto               set-cookie-parser
+chokidar                gopd                    sirv
+clsx                    has-symbols             source-map-js
+combined-stream         has-tostringtag         svelte
+cookie                  hasown                  svelte-check
+debug                   import-meta-resolve     totalist
+deepmerge               is-reference            typescript
+delayed-stream          kleur                   vite
+devalue                 locate-character        vitefu
+dunder-proto            magic-string            zimmerframe
+es-define-property      math-intrinsics
+./node_modules/@esbuild:
+darwin-arm64
+./node_modules/@esbuild/darwin-arm64:
+README.md       bin             package.json
+./node_modules/@esbuild/darwin-arm64/bin:
+esbuild
+./node_modules/@jridgewell:
+gen-mapping     remapping       resolve-uri     sourcemap-codec trace-mapping
+./node_modules/@jridgewell/gen-mapping:
+LICENSE         dist            src
+README.md       package.json    types
+./node_modules/@jridgewell/gen-mapping/dist:
+gen-mapping.mjs         gen-mapping.umd.js      types
+gen-mapping.mjs.map     gen-mapping.umd.js.map
+./node_modules/@jridgewell/gen-mapping/dist/types:
+gen-mapping.d.ts        sourcemap-segment.d.ts
+set-array.d.ts          types.d.ts
+./node_modules/@jridgewell/gen-mapping/src:
+gen-mapping.ts          sourcemap-segment.ts
+set-array.ts            types.ts
+./node_modules/@jridgewell/gen-mapping/types:
+gen-mapping.d.cts               sourcemap-segment.d.cts
+gen-mapping.d.cts.map           sourcemap-segment.d.cts.map
+gen-mapping.d.mts               sourcemap-segment.d.mts
+gen-mapping.d.mts.map           sourcemap-segment.d.mts.map
+set-array.d.cts                 types.d.cts
+set-array.d.cts.map             types.d.cts.map
+set-array.d.mts                 types.d.mts
+set-array.d.mts.map             types.d.mts.map
+./node_modules/@jridgewell/remapping:
+LICENSE         dist            src
+README.md       package.json    types
+./node_modules/@jridgewell/remapping/dist:
+remapping.mjs           remapping.umd.js
+remapping.mjs.map       remapping.umd.js.map
+./node_modules/@jridgewell/remapping/src:
+build-source-map-tree.ts        source-map.ts
+remapping.ts                    types.ts
+source-map-tree.ts
+./node_modules/@jridgewell/remapping/types:
+build-source-map-tree.d.cts     source-map-tree.d.mts
+build-source-map-tree.d.cts.map source-map-tree.d.mts.map
+build-source-map-tree.d.mts     source-map.d.cts
+build-source-map-tree.d.mts.map source-map.d.cts.map
+remapping.d.cts                 source-map.d.mts
+remapping.d.cts.map             source-map.d.mts.map
+remapping.d.mts                 types.d.cts
+remapping.d.mts.map             types.d.cts.map
+source-map-tree.d.cts           types.d.mts
+source-map-tree.d.cts.map       types.d.mts.map
+./node_modules/@jridgewell/resolve-uri:
+LICENSE         README.md       dist            package.json
+./node_modules/@jridgewell/resolve-uri/dist:
+resolve-uri.mjs         resolve-uri.umd.js      types
+resolve-uri.mjs.map     resolve-uri.umd.js.map
+./node_modules/@jridgewell/resolve-uri/dist/types:
+resolve-uri.d.ts
+./node_modules/@jridgewell/sourcemap-codec:
+LICENSE         dist            src
+README.md       package.json    types
+./node_modules/@jridgewell/sourcemap-codec/dist:
+sourcemap-codec.mjs             sourcemap-codec.umd.js
+sourcemap-codec.mjs.map         sourcemap-codec.umd.js.map
+./node_modules/@jridgewell/sourcemap-codec/src:
+scopes.ts               strings.ts
+sourcemap-codec.ts      vlq.ts
+./node_modules/@jridgewell/sourcemap-codec/types:
+scopes.d.cts                    strings.d.cts
+scopes.d.cts.map                strings.d.cts.map
+scopes.d.mts                    strings.d.mts
+scopes.d.mts.map                strings.d.mts.map
+sourcemap-codec.d.cts           vlq.d.cts
+sourcemap-codec.d.cts.map       vlq.d.cts.map
+sourcemap-codec.d.mts           vlq.d.mts
+sourcemap-codec.d.mts.map       vlq.d.mts.map
+./node_modules/@jridgewell/trace-mapping:
+LICENSE         dist            src
+README.md       package.json    types
+./node_modules/@jridgewell/trace-mapping/dist:
+trace-mapping.mjs               trace-mapping.umd.js
+trace-mapping.mjs.map           trace-mapping.umd.js.map
+./node_modules/@jridgewell/trace-mapping/src:
+binary-search.ts        resolve.ts              strip-filename.ts
+by-source.ts            sort.ts                 trace-mapping.ts
+flatten-map.ts          sourcemap-segment.ts    types.ts
+./node_modules/@jridgewell/trace-mapping/types:
+binary-search.d.cts             sort.d.mts
+binary-search.d.cts.map         sort.d.mts.map
+binary-search.d.mts             sourcemap-segment.d.cts
+binary-search.d.mts.map         sourcemap-segment.d.cts.map
+by-source.d.cts                 sourcemap-segment.d.mts
+by-source.d.cts.map             sourcemap-segment.d.mts.map
+by-source.d.mts                 strip-filename.d.cts
+by-source.d.mts.map             strip-filename.d.cts.map
+flatten-map.d.cts               strip-filename.d.mts
+flatten-map.d.cts.map           strip-filename.d.mts.map
+flatten-map.d.mts               trace-mapping.d.cts
+flatten-map.d.mts.map           trace-mapping.d.cts.map
+resolve.d.cts                   trace-mapping.d.mts
+resolve.d.cts.map               trace-mapping.d.mts.map
+resolve.d.mts                   types.d.cts
+resolve.d.mts.map               types.d.cts.map
+sort.d.cts                      types.d.mts
+sort.d.cts.map                  types.d.mts.map
+./node_modules/@polka:
+url
+./node_modules/@polka/url:
+build.js        build.mjs       index.d.ts      package.json    readme.md
+./node_modules/@rollup:
+rollup-darwin-arm64
+./node_modules/@rollup/rollup-darwin-arm64:
+README.md                       rollup.darwin-arm64.node
+package.json
+./node_modules/@standard-schema:
+spec
+./node_modules/@standard-schema/spec:
+LICENSE         README.md       dist            package.json
+./node_modules/@standard-schema/spec/dist:
+index.cjs       index.d.cts     index.d.ts      index.js
+./node_modules/@sveltejs:
+acorn-typescript                kit
+adapter-auto                    vite-plugin-svelte
+adapter-static                  vite-plugin-svelte-inspector
+./node_modules/@sveltejs/acorn-typescript:
+LICENSE.md      README.md       index.d.ts      index.js        package.json
+./node_modules/@sveltejs/adapter-auto:
+LICENSE         adapters.js     index.js
+README.md       index.d.ts      package.json
+./node_modules/@sveltejs/adapter-static:
+LICENSE         index.d.ts      package.json
+README.md       index.js        platforms.js
+./node_modules/@sveltejs/kit:
+LICENSE         package.json    svelte-kit.js
+README.md       src             types
+./node_modules/@sveltejs/kit/src:
+cli.js          core            runtime         utils
+constants.js    exports         types           version.js
+./node_modules/@sveltejs/kit/src/core:
+adapt                   generate_manifest       utils.js
+config                  postbuild
+env.js                  sync
+./node_modules/@sveltejs/kit/src/core/adapt:
+builder.js      index.js
+./node_modules/@sveltejs/kit/src/core/config:
+default-error.html      options.js
+index.js                types.d.ts
+./node_modules/@sveltejs/kit/src/core/generate_manifest:
+find_server_assets.js   index.js
+./node_modules/@sveltejs/kit/src/core/postbuild:
+analyse.js      entities.js     prerender.js
+crawl.js        fallback.js     queue.js
+./node_modules/@sveltejs/kit/src/core/sync:
+create_manifest_data            write_non_ambient.js
+sync.js                         write_root.js
+ts.js                           write_server.js
+utils.js                        write_tsconfig.js
+write_ambient.js                write_types
+write_client_manifest.js
+./node_modules/@sveltejs/kit/src/core/sync/create_manifest_data:
+conflict.js     index.js        sort.js         types.d.ts
+./node_modules/@sveltejs/kit/src/core/sync/write_types:
+index.js
+./node_modules/@sveltejs/kit/src/exports:
+hooks           internal        public.d.ts
+index.js        node            vite
+./node_modules/@sveltejs/kit/src/exports/hooks:
+index.js        sequence.js
+./node_modules/@sveltejs/kit/src/exports/internal:
+event.js                remote-functions.js
+index.js                server.js
+./node_modules/@sveltejs/kit/src/exports/node:
+index.js        polyfills.js
+./node_modules/@sveltejs/kit/src/exports/vite:
+build           index.js        preview         types.d.ts
+dev             module_ids.js   static_analysis utils.js
+./node_modules/@sveltejs/kit/src/exports/vite/build:
+build_server.js         build_service_worker.js utils.js
+./node_modules/@sveltejs/kit/src/exports/vite/dev:
+index.js
+./node_modules/@sveltejs/kit/src/exports/vite/preview:
+index.js
+./node_modules/@sveltejs/kit/src/exports/vite/static_analysis:
+index.js        utils.js
+./node_modules/@sveltejs/kit/src/runtime:
+app                     form-utils.js           shared.js
+client                  pathname.js             telemetry
+components              server                  utils.js
+env                     shared-server.js
+./node_modules/@sveltejs/kit/src/runtime/app:
+environment     navigation.js   server          stores.js
+forms.js        paths           state
+./node_modules/@sveltejs/kit/src/runtime/app/environment:
+index.js        types.d.ts
+./node_modules/@sveltejs/kit/src/runtime/app/paths:
+client.js       internal        server.js
+index.js        public.d.ts     types.d.ts
+./node_modules/@sveltejs/kit/src/runtime/app/paths/internal:
+client.js       server.js
+./node_modules/@sveltejs/kit/src/runtime/app/server:
+index.js        remote
+./node_modules/@sveltejs/kit/src/runtime/app/server/remote:
+command.js      index.js        query.js
+form.js         prerender.js    shared.js
+./node_modules/@sveltejs/kit/src/runtime/app/state:
+client.js       index.js        server.js
+./node_modules/@sveltejs/kit/src/runtime/client:
+bundle.js               fetcher.js              state.svelte.js
+client.js               parse.js                types.d.ts
+constants.js            remote-functions        utils.js
+entry.js                session-storage.js
+./node_modules/@sveltejs/kit/src/runtime/client/remote-functions:
+command.svelte.js       index.js                query.svelte.js
+form.svelte.js          prerender.svelte.js     shared.svelte.js
+./node_modules/@sveltejs/kit/src/runtime/components:
+svelte-4        svelte-5
+./node_modules/@sveltejs/kit/src/runtime/components/svelte-4:
+error.svelte    layout.svelte
+./node_modules/@sveltejs/kit/src/runtime/components/svelte-5:
+error.svelte    layout.svelte
+./node_modules/@sveltejs/kit/src/runtime/env:
+dynamic
+./node_modules/@sveltejs/kit/src/runtime/env/dynamic:
+private.js      public.js
+./node_modules/@sveltejs/kit/src/runtime/server:
+ambient.d.ts            endpoint.js             remote.js
+app.js                  env_module.js           respond.js
+constants.js            fetch.js                utils.js
+cookie.js               index.js                validate-headers.js
+data                    page
+./node_modules/@sveltejs/kit/src/runtime/server/data:
+index.js
+./node_modules/@sveltejs/kit/src/runtime/server/page:
+actions.js              index.js                serialize_data.js
+crypto.js               load_data.js            server_routing.js
+csp.js                  render.js               types.d.ts
+data_serializer.js      respond_with_error.js
+./node_modules/@sveltejs/kit/src/runtime/telemetry:
+noop.js         otel.js         record_span.js
+./node_modules/@sveltejs/kit/src/types:
+ambient-private.d.ts    global-private.d.ts     private.d.ts
+ambient.d.ts            internal.d.ts           synthetic
+./node_modules/@sveltejs/kit/src/types/synthetic:
+$env+dynamic+private.md $env+static+private.md  $lib.md
+$env+dynamic+public.md  $env+static+public.md
+./node_modules/@sveltejs/kit/src/utils:
+array.js        exports.js      functions.js    misc.js         streaming.js
+env.js          features.js     hash.js         page_nodes.js   url.js
+error.js        filesystem.js   http.js         promise.js
+escape.js       fork.js         import.js       routing.js
+./node_modules/@sveltejs/kit/types:
+index.d.ts      index.d.ts.map
+./node_modules/@sveltejs/vite-plugin-svelte:
+LICENSE         README.md       package.json    src             types
+./node_modules/@sveltejs/vite-plugin-svelte/src:
+handle-hot-update.js    preprocess.js           types
+index.js                public.d.ts             utils
+./node_modules/@sveltejs/vite-plugin-svelte/src/types:
+compile.d.ts                    options.d.ts
+id.d.ts                         plugin-api.d.ts
+log.d.ts                        vite-plugin-svelte-stats.d.ts
+./node_modules/@sveltejs/vite-plugin-svelte/src/utils:
+compile.js                      log.js
+constants.js                    optimizer.js
+dependencies.js                 options.js
+error.js                        preprocess.js
+esbuild.js                      sourcemaps.js
+hash.js                         svelte-version.js
+id.js                           vite-plugin-svelte-cache.js
+load-raw.js                     vite-plugin-svelte-stats.js
+load-svelte-config.js           watch.js
+./node_modules/@sveltejs/vite-plugin-svelte/types:
+index.d.ts      index.d.ts.map
+./node_modules/@sveltejs/vite-plugin-svelte-inspector:
+LICENSE         README.md       package.json    src             types
+./node_modules/@sveltejs/vite-plugin-svelte-inspector/src:
+debug.js        options.js      runtime
+index.js        public.d.ts     utils.js
+./node_modules/@sveltejs/vite-plugin-svelte-inspector/src/runtime:
+Inspector.svelte        load-inspector.js
+./node_modules/@sveltejs/vite-plugin-svelte-inspector/types:
+index.d.ts      index.d.ts.map
+./node_modules/@types:
+cookie  estree
+./node_modules/@types/cookie:
+LICENSE         README.md       index.d.ts      package.json
+./node_modules/@types/estree:
+LICENSE         README.md       flow.d.ts       index.d.ts      package.json
+./node_modules/acorn:
+CHANGELOG.md    README.md       dist
+LICENSE         bin             package.json
+./node_modules/acorn/bin:
+acorn
+./node_modules/acorn/dist:
+acorn.d.mts     acorn.d.ts      acorn.js        acorn.mjs       bin.js
+./node_modules/aria-query:
+LICENSE         README.md       lib             package.json
+./node_modules/aria-query/lib:
+ariaPropsMap.js         etc                     rolesMap.js
+domMap.js               index.js                util
+elementRoleMap.js       roleElementMap.js
+./node_modules/aria-query/lib/etc:
+roles
+./node_modules/aria-query/lib/etc/roles:
+abstract                ariaGraphicsRoles.js    graphics
+ariaAbstractRoles.js    ariaLiteralRoles.js     literal
+ariaDpubRoles.js        dpub
+./node_modules/aria-query/lib/etc/roles/abstract:
+commandRole.js          rangeRole.js            selectRole.js
+compositeRole.js        roletypeRole.js         structureRole.js
+inputRole.js            sectionRole.js          widgetRole.js
+landmarkRole.js         sectionheadRole.js      windowRole.js
+./node_modules/aria-query/lib/etc/roles/dpub:
+docAbstractRole.js              docFootnoteRole.js
+docAcknowledgmentsRole.js       docForewordRole.js
+docAfterwordRole.js             docGlossaryRole.js
+docAppendixRole.js              docGlossrefRole.js
+docBacklinkRole.js              docIndexRole.js
+docBiblioentryRole.js           docIntroductionRole.js
+docBibliographyRole.js          docNoterefRole.js
+docBibliorefRole.js             docNoticeRole.js
+docChapterRole.js               docPagebreakRole.js
+docColophonRole.js              docPagefooterRole.js
+docConclusionRole.js            docPageheaderRole.js
+docCoverRole.js                 docPagelistRole.js
+docCreditRole.js                docPartRole.js
+docCreditsRole.js               docPrefaceRole.js
+docDedicationRole.js            docPrologueRole.js
+docEndnoteRole.js               docPullquoteRole.js
+docEndnotesRole.js              docQnaRole.js
+docEpigraphRole.js              docSubtitleRole.js
+docEpilogueRole.js              docTipRole.js
+docErrataRole.js                docTocRole.js
+docExampleRole.js
+./node_modules/aria-query/lib/etc/roles/graphics:
+graphicsDocumentRole.js graphicsObjectRole.js   graphicsSymbolRole.js
+./node_modules/aria-query/lib/etc/roles/literal:
+alertRole.js            gridcellRole.js         regionRole.js
+alertdialogRole.js      groupRole.js            rowRole.js
+applicationRole.js      headingRole.js          rowgroupRole.js
+articleRole.js          imgRole.js              rowheaderRole.js
+bannerRole.js           insertionRole.js        scrollbarRole.js
+blockquoteRole.js       linkRole.js             searchRole.js
+buttonRole.js           listRole.js             searchboxRole.js
+captionRole.js          listboxRole.js          separatorRole.js
+cellRole.js             listitemRole.js         sliderRole.js
+checkboxRole.js         logRole.js              spinbuttonRole.js
+codeRole.js             mainRole.js             statusRole.js
+columnheaderRole.js     markRole.js             strongRole.js
+comboboxRole.js         marqueeRole.js          subscriptRole.js
+complementaryRole.js    mathRole.js             superscriptRole.js
+contentinfoRole.js      menuRole.js             switchRole.js
+definitionRole.js       menubarRole.js          tabRole.js
+deletionRole.js         menuitemRole.js         tableRole.js
+dialogRole.js           menuitemcheckboxRole.js tablistRole.js
+directoryRole.js        menuitemradioRole.js    tabpanelRole.js
+documentRole.js         meterRole.js            termRole.js
+emphasisRole.js         navigationRole.js       textboxRole.js
+feedRole.js             noneRole.js             timeRole.js
+figureRole.js           noteRole.js             timerRole.js
+formRole.js             optionRole.js           toolbarRole.js
+genericRole.js          paragraphRole.js        tooltipRole.js
+graphicsDocumentRole.js presentationRole.js     treeRole.js
+graphicsObjectRole.js   progressbarRole.js      treegridRole.js
+graphicsSymbolRole.js   radioRole.js            treeitemRole.js
+gridRole.js             radiogroupRole.js
+./node_modules/aria-query/lib/util:
+iterationDecorator.js   iteratorProxy.js
+./node_modules/asynckit:
+LICENSE                 lib                     serialOrdered.js
+README.md               package.json            stream.js
+bench.js                parallel.js
+index.js                serial.js
+./node_modules/asynckit/lib:
+abort.js                        readable_serial.js
+async.js                        readable_serial_ordered.js
+defer.js                        state.js
+iterate.js                      streamify.js
+readable_asynckit.js            terminator.js
+readable_parallel.js
+./node_modules/axios:
+CHANGELOG.md            dist                    lib
+LICENSE                 index.d.cts             package.json
+MIGRATION_GUIDE.md      index.d.ts
+README.md               index.js
+./node_modules/axios/dist:
+axios.js                axios.min.js.map        node
+axios.js.map            browser
+axios.min.js            esm
+./node_modules/axios/dist/browser:
+axios.cjs       axios.cjs.map
+./node_modules/axios/dist/esm:
+axios.js                axios.min.js
+axios.js.map            axios.min.js.map
+./node_modules/axios/dist/node:
+axios.cjs       axios.cjs.map
+./node_modules/axios/lib:
+adapters        cancel          defaults        helpers         utils.js
+axios.js        core            env             platform
+./node_modules/axios/lib/adapters:
+README.md       adapters.js     fetch.js        http.js         xhr.js
+./node_modules/axios/lib/cancel:
+CancelToken.js          CanceledError.js        isCancel.js
+./node_modules/axios/lib/core:
+Axios.js                README.md               settle.js
+AxiosError.js           buildFullPath.js        transformData.js
+AxiosHeaders.js         dispatchRequest.js
+InterceptorManager.js   mergeConfig.js
+./node_modules/axios/lib/defaults:
+index.js        transitional.js
+./node_modules/axios/lib/env:
+README.md       classes         data.js
+./node_modules/axios/lib/env/classes:
+FormData.js
+./node_modules/axios/lib/helpers:
+AxiosTransformStream.js         isAbsoluteURL.js
+AxiosURLSearchParams.js         isAxiosError.js
+HttpStatusCode.js               isURLSameOrigin.js
+README.md                       null.js
+ZlibHeaderTransformStream.js    parseHeaders.js
+bind.js                         parseProtocol.js
+buildURL.js                     progressEventReducer.js
+callbackify.js                  readBlob.js
+combineURLs.js                  resolveConfig.js
+composeSignals.js               speedometer.js
+cookies.js                      spread.js
+deprecatedMethod.js             throttle.js
+estimateDataURLDecodedBytes.js  toFormData.js
+formDataToJSON.js               toURLEncodedForm.js
+formDataToStream.js             trackStream.js
+fromDataURI.js                  validator.js
+./node_modules/axios/lib/platform:
+browser         common          index.js        node
+./node_modules/axios/lib/platform/browser:
+classes         index.js
+./node_modules/axios/lib/platform/browser/classes:
+Blob.js                 FormData.js             URLSearchParams.js
+./node_modules/axios/lib/platform/common:
+utils.js
+./node_modules/axios/lib/platform/node:
+classes         index.js
+./node_modules/axios/lib/platform/node/classes:
+FormData.js             URLSearchParams.js
+./node_modules/axobject-query:
+LICENSE         README.md       lib             package.json
+./node_modules/axobject-query/lib:
+AXObjectElementMap.js   elementAXObjectMap.js   util
+AXObjectRoleMap.js      etc
+AXObjectsMap.js         index.js
+./node_modules/axobject-query/lib/etc:
+objects
+./node_modules/axobject-query/lib/etc/objects:
+AbbrRole.js                     MarqueeRole.js
+AlertDialogRole.js              MathRole.js
+AlertRole.js                    MenuBarRole.js
+AnnotationRole.js               MenuButtonRole.js
+ApplicationRole.js              MenuItemCheckBoxRole.js
+ArticleRole.js                  MenuItemRadioRole.js
+AudioRole.js                    MenuItemRole.js
+BannerRole.js                   MenuListOptionRole.js
+BlockquoteRole.js               MenuListPopupRole.js
+BusyIndicatorRole.js            MenuRole.js
+ButtonRole.js                   MeterRole.js
+CanvasRole.js                   NavigationRole.js
+CaptionRole.js                  NoneRole.js
+CellRole.js                     NoteRole.js
+CheckBoxRole.js                 OutlineRole.js
+ColorWellRole.js                ParagraphRole.js
+ColumnHeaderRole.js             PopUpButtonRole.js
+ColumnRole.js                   PreRole.js
+ComboBoxRole.js                 PresentationalRole.js
+ComplementaryRole.js            ProgressIndicatorRole.js
+ContentInfoRole.js              RadioButtonRole.js
+DateRole.js                     RadioGroupRole.js
+DateTimeRole.js                 RegionRole.js
+DefinitionRole.js               RootWebAreaRole.js
+DescriptionListDetailRole.js    RowHeaderRole.js
+DescriptionListRole.js          RowRole.js
+DescriptionListTermRole.js      RubyRole.js
+DetailsRole.js                  RulerRole.js
+DialogRole.js                   SVGRootRole.js
+DirectoryRole.js                ScrollAreaRole.js
+DisclosureTriangleRole.js       ScrollBarRole.js
+DivRole.js                      SeamlessWebAreaRole.js
+DocumentRole.js                 SearchBoxRole.js
+EmbeddedObjectRole.js           SearchRole.js
+FeedRole.js                     SliderRole.js
+FigcaptionRole.js               SliderThumbRole.js
+FigureRole.js                   SpinButtonPartRole.js
+FooterRole.js                   SpinButtonRole.js
+FormRole.js                     SplitterRole.js
+GridRole.js                     StaticTextRole.js
+GroupRole.js                    StatusRole.js
+HeadingRole.js                  SwitchRole.js
+IframePresentationalRole.js     TabGroupRole.js
+IframeRole.js                   TabListRole.js
+IgnoredRole.js                  TabPanelRole.js
+ImageMapLinkRole.js             TabRole.js
+ImageMapRole.js                 TableHeaderContainerRole.js
+ImageRole.js                    TableRole.js
+InlineTextBoxRole.js            TermRole.js
+InputTimeRole.js                TextAreaRole.js
+LabelRole.js                    TextFieldRole.js
+LegendRole.js                   TimeRole.js
+LineBreakRole.js                TimerRole.js
+LinkRole.js                     ToggleButtonRole.js
+ListBoxOptionRole.js            ToolbarRole.js
+ListBoxRole.js                  TreeGridRole.js
+ListItemRole.js                 TreeItemRole.js
+ListMarkerRole.js               TreeRole.js
+ListRole.js                     UserInterfaceTooltipRole.js
+LogRole.js                      VideoRole.js
+MainRole.js                     WebAreaRole.js
+MarkRole.js                     WindowRole.js
+./node_modules/axobject-query/lib/util:
+iterationDecorator.js   iteratorProxy.js
+./node_modules/call-bind-apply-helpers:
+CHANGELOG.md            applyBind.js            index.js
+LICENSE                 functionApply.d.ts      package.json
+README.md               functionApply.js        reflectApply.d.ts
+actualApply.d.ts        functionCall.d.ts       reflectApply.js
+actualApply.js          functionCall.js         test
+applyBind.d.ts          index.d.ts              tsconfig.json
+./node_modules/call-bind-apply-helpers/test:
+index.js
+./node_modules/chokidar:
+LICENSE         esm             handler.js      index.js
+README.md       handler.d.ts    index.d.ts      package.json
+./node_modules/chokidar/esm:
+handler.d.ts    handler.js      index.d.ts      index.js        package.json
+./node_modules/clsx:
+clsx.d.mts      dist            package.json
+clsx.d.ts       license         readme.md
+./node_modules/clsx/dist:
+clsx.js         clsx.min.js     clsx.mjs        lite.js         lite.mjs
+./node_modules/combined-stream:
+License         Readme.md       lib             package.json    yarn.lock
+./node_modules/combined-stream/lib:
+combined_stream.js
+./node_modules/cookie:
+HISTORY.md      README.md       index.js
+LICENSE         SECURITY.md     package.json
+./node_modules/debug:
+LICENSE         README.md       package.json    src
+./node_modules/debug/src:
+browser.js      common.js       index.js        node.js
+./node_modules/deepmerge:
+changelog.md            index.js                readme.md
+dist                    license.txt             rollup.config.js
+index.d.ts              package.json
+./node_modules/deepmerge/dist:
+cjs.js  umd.js
+./node_modules/delayed-stream:
+License         Makefile        Readme.md       lib             package.json
+./node_modules/delayed-stream/lib:
+delayed_stream.js
+./node_modules/devalue:
+LICENSE         index.js        src
+README.md       package.json    types
+./node_modules/devalue/src:
+base64.js       parse.js        types.d.ts      utils.js
+constants.js    stringify.js    uneval.js
+./node_modules/devalue/types:
+index.d.ts      index.d.ts.map
+./node_modules/dunder-proto:
+CHANGELOG.md    README.md       get.js          set.d.ts        test
+LICENSE         get.d.ts        package.json    set.js          tsconfig.json
+./node_modules/dunder-proto/test:
+get.js          index.js        set.js
+./node_modules/es-define-property:
+CHANGELOG.md    README.md       index.js        test
+LICENSE         index.d.ts      package.json    tsconfig.json
+./node_modules/es-define-property/test:
+index.js
+./node_modules/es-errors:
+CHANGELOG.md    eval.js         range.d.ts      syntax.d.ts     type.d.ts
+LICENSE         index.d.ts      range.js        syntax.js       type.js
+README.md       index.js        ref.d.ts        test            uri.d.ts
+eval.d.ts       package.json    ref.js          tsconfig.json   uri.js
+./node_modules/es-errors/test:
+index.js
+./node_modules/es-object-atoms:
+CHANGELOG.md                    index.d.ts
+LICENSE                         index.js
+README.md                       isObject.d.ts
+RequireObjectCoercible.d.ts     isObject.js
+RequireObjectCoercible.js       package.json
+ToObject.d.ts                   test
+ToObject.js                     tsconfig.json
+./node_modules/es-object-atoms/test:
+index.js
+./node_modules/es-set-tostringtag:
+CHANGELOG.md    README.md       index.js        test
+LICENSE         index.d.ts      package.json    tsconfig.json
+./node_modules/es-set-tostringtag/test:
+index.js
+./node_modules/esbuild:
+LICENSE.md      bin             lib
+README.md       install.js      package.json
+./node_modules/esbuild/bin:
+esbuild
+./node_modules/esbuild/lib:
+main.d.ts       main.js
+./node_modules/esm-env:
+CHANGELOG.md            dev-fallback.js         package.json
+LICENSE                 false.js                true.js
+README.md               index.d.ts
+browser-fallback.js     index.js
+./node_modules/esrap:
+LICENSE         README.md       package.json    src             types
+./node_modules/esrap/src:
+context.js      index.js        languages       public.d.ts     types.d.ts
+./node_modules/esrap/src/languages:
+ts              tsx             types.d.ts
+./node_modules/esrap/src/languages/ts:
+index.js        public.d.ts
+./node_modules/esrap/src/languages/tsx:
+index.js        public.d.ts
+./node_modules/esrap/types:
+index.d.ts      index.d.ts.map
+./node_modules/fdir:
+LICENSE         README.md       dist            package.json
+./node_modules/fdir/dist:
+index.cjs       index.d.cts     index.d.mts     index.mjs
+./node_modules/follow-redirects:
+LICENSE         debug.js        https.js        package.json
+README.md       http.js         index.js
+./node_modules/form-data:
+CHANGELOG.md    README.md       lib
+License         index.d.ts      package.json
+./node_modules/form-data/lib:
+browser.js      form_data.js    populate.js
+./node_modules/fsevents:
+LICENSE         fsevents.d.ts   fsevents.node
+README.md       fsevents.js     package.json
+./node_modules/function-bind:
+CHANGELOG.md            implementation.js       test
+LICENSE                 index.js
+README.md               package.json
+./node_modules/function-bind/test:
+index.js
+./node_modules/get-intrinsic:
+CHANGELOG.md    README.md       package.json
+LICENSE         index.js        test
+./node_modules/get-intrinsic/test:
+GetIntrinsic.js
+./node_modules/get-proto:
+CHANGELOG.md                    Reflect.getPrototypeOf.js
+LICENSE                         index.d.ts
+Object.getPrototypeOf.d.ts      index.js
+Object.getPrototypeOf.js        package.json
+README.md                       test
+Reflect.getPrototypeOf.d.ts     tsconfig.json
+./node_modules/get-proto/test:
+index.js
+./node_modules/gopd:
+CHANGELOG.md    README.md       gOPD.js         index.js        test
+LICENSE         gOPD.d.ts       index.d.ts      package.json    tsconfig.json
+./node_modules/gopd/test:
+index.js
+./node_modules/has-symbols:
+CHANGELOG.md    README.md       index.js        shams.d.ts      test
+LICENSE         index.d.ts      package.json    shams.js        tsconfig.json
+./node_modules/has-symbols/test:
+index.js        shams           tests.js
+./node_modules/has-symbols/test/shams:
+core-js.js                      get-own-property-symbols.js
+./node_modules/has-tostringtag:
+CHANGELOG.md    README.md       index.js        shams.d.ts      test
+LICENSE         index.d.ts      package.json    shams.js        tsconfig.json
+./node_modules/has-tostringtag/test:
+index.js        shams           tests.js
+./node_modules/has-tostringtag/test/shams:
+core-js.js                      get-own-property-symbols.js
+./node_modules/hasown:
+CHANGELOG.md    README.md       index.js        tsconfig.json
+LICENSE         index.d.ts      package.json
+./node_modules/import-meta-resolve:
+index.d.ts      index.js        license         readme.md
+index.d.ts.map  lib             package.json
+./node_modules/import-meta-resolve/lib:
+errors.d.ts                     package-json-reader.js
+errors.d.ts.map                 resolve.d.ts
+errors.js                       resolve.d.ts.map
+get-format.d.ts                 resolve.js
+get-format.d.ts.map             utils.d.ts
+get-format.js                   utils.d.ts.map
+package-json-reader.d.ts        utils.js
+package-json-reader.d.ts.map
+./node_modules/is-reference:
+README.md       package.json    src             types
+./node_modules/is-reference/src:
+index.js
+./node_modules/is-reference/types:
+index.d.ts      index.d.ts.map
+./node_modules/kleur:
+colors.d.ts     colors.mjs      index.js        license         readme.md
+colors.js       index.d.ts      index.mjs       package.json
+./node_modules/locate-character:
+README.md       package.json    src             types
+./node_modules/locate-character/src:
+index.js        types.d.ts
+./node_modules/locate-character/types:
+index.d.ts      index.d.ts.map
+./node_modules/magic-string:
+LICENSE         README.md       dist            package.json
+./node_modules/magic-string/dist:
+magic-string.cjs.d.ts   magic-string.es.d.mts   magic-string.umd.js
+magic-string.cjs.js     magic-string.es.mjs     magic-string.umd.js.map
+magic-string.cjs.js.map magic-string.es.mjs.map
+./node_modules/math-intrinsics:
+CHANGELOG.md            isInteger.js            package.json
+LICENSE                 isNaN.d.ts              pow.d.ts
+README.md               isNaN.js                pow.js
+abs.d.ts                isNegativeZero.d.ts     round.d.ts
+abs.js                  isNegativeZero.js       round.js
+constants               max.d.ts                sign.d.ts
+floor.d.ts              max.js                  sign.js
+floor.js                min.d.ts                test
+isFinite.d.ts           min.js                  tsconfig.json
+isFinite.js             mod.d.ts
+isInteger.d.ts          mod.js
+./node_modules/math-intrinsics/constants:
+maxArrayLength.d.ts     maxSafeInteger.d.ts     maxValue.d.ts
+maxArrayLength.js       maxSafeInteger.js       maxValue.js
+./node_modules/math-intrinsics/test:
+index.js
+./node_modules/mime-db:
+HISTORY.md      README.md       index.js
+LICENSE         db.json         package.json
+./node_modules/mime-types:
+HISTORY.md      LICENSE         README.md       index.js        package.json
+./node_modules/mri:
+index.d.ts      lib             license.md      package.json    readme.md
+./node_modules/mri/lib:
+index.js        index.mjs
+./node_modules/mrmime:
+index.d.ts      index.mjs       package.json
+index.js        license         readme.md
+./node_modules/ms:
+index.js        license.md      package.json    readme.md
+./node_modules/nanoid:
+LICENSE                 index.browser.js        nanoid.js
+README.md               index.cjs               non-secure
+async                   index.d.cts             package.json
+bin                     index.d.ts              url-alphabet
+index.browser.cjs       index.js
+./node_modules/nanoid/async:
+index.browser.cjs       index.d.ts              package.json
+index.browser.js        index.js
+index.cjs               index.native.js
+./node_modules/nanoid/bin:
+nanoid.cjs
+./node_modules/nanoid/non-secure:
+index.cjs       index.d.ts      index.js        package.json
+./node_modules/nanoid/url-alphabet:
+index.cjs       index.js        package.json
+./node_modules/picocolors:
+LICENSE                 picocolors.browser.js   types.d.ts
+README.md               picocolors.d.ts
+package.json            picocolors.js
+./node_modules/postcss:
+LICENSE         README.md       lib             package.json
+./node_modules/postcss/lib:
+at-rule.d.ts            list.d.ts               result.d.ts
+at-rule.js              list.js                 result.js
+comment.d.ts            map-generator.js        root.d.ts
+comment.js              no-work-result.d.ts     root.js
+container.d.ts          no-work-result.js       rule.d.ts
+container.js            node.d.ts               rule.js
+css-syntax-error.d.ts   node.js                 stringifier.d.ts
+css-syntax-error.js     parse.d.ts              stringifier.js
+declaration.d.ts        parse.js                stringify.d.ts
+declaration.js          parser.js               stringify.js
+document.d.ts           postcss.d.mts           symbols.js
+document.js             postcss.d.ts            terminal-highlight.js
+fromJSON.d.ts           postcss.js              tokenize.js
+fromJSON.js             postcss.mjs             warn-once.js
+input.d.ts              previous-map.d.ts       warning.d.ts
+input.js                previous-map.js         warning.js
+lazy-result.d.ts        processor.d.ts
+lazy-result.js          processor.js
+./node_modules/proxy-from-env:
+LICENSE         README.md       index.js        package.json    test.js
+./node_modules/readdirp:
+LICENSE         esm             index.js
+README.md       index.d.ts      package.json
+./node_modules/readdirp/esm:
+index.d.ts      index.js        package.json
+./node_modules/rollup:
+LICENSE.md      README.md       dist            package.json
+./node_modules/rollup/dist:
+bin                     loadConfigFile.d.ts     parseAst.js
+es                      loadConfigFile.js       rollup.d.ts
+getLogFilter.d.ts       native.js               rollup.js
+getLogFilter.js         parseAst.d.ts           shared
+./node_modules/rollup/dist/bin:
+rollup
+./node_modules/rollup/dist/es:
+getLogFilter.js package.json    parseAst.js     rollup.js       shared
+./node_modules/rollup/dist/es/shared:
+node-entry.js   parseAst.js     watch.js
+./node_modules/rollup/dist/shared:
+fsevents-importer.js    parseAst.js             watch.js
+index.js                rollup.js
+loadConfigFile.js       watch-cli.js
+./node_modules/sade:
+index.d.ts      lib             license         package.json    readme.md
+./node_modules/sade/lib:
+index.js        index.mjs
+./node_modules/set-cookie-parser:
+LICENSE         README.md       lib             package.json
+./node_modules/set-cookie-parser/lib:
+set-cookie.js
+./node_modules/sirv:
+build.js        index.d.mts     package.json
+build.mjs       index.d.ts      readme.md
+./node_modules/source-map-js:
+LICENSE         lib             source-map.d.ts
+README.md       package.json    source-map.js
+./node_modules/source-map-js/lib:
+array-set.js                    source-map-consumer.js
+base64-vlq.js                   source-map-generator.d.ts
+base64.js                       source-map-generator.js
+binary-search.js                source-node.d.ts
+mapping-list.js                 source-node.js
+quick-sort.js                   util.js
+source-map-consumer.d.ts
+./node_modules/svelte:
+LICENSE.md              easing.d.ts             src
+README.md               elements.d.ts           store.d.ts
+action.d.ts             index.d.ts              svelte-html.d.ts
+animate.d.ts            legacy.d.ts             transition.d.ts
+compiler                motion.d.ts             types
+compiler.d.ts           package.json
+./node_modules/svelte/compiler:
+index.js        package.json
+./node_modules/svelte/src:
+animate                 html-tree-validation.js server
+attachments             index-client.js         store
+compiler                index-server.js         transition
+constants.js            internal                utils.js
+easing                  legacy                  version.js
+escaping.js             motion
+events                  reactivity
+./node_modules/svelte/src/animate:
+index.js
+./node_modules/svelte/src/attachments:
+index.js
+./node_modules/svelte/src/compiler:
+errors.js               phases                  utils
+index.js                preprocess              validate-options.js
+legacy.js               print                   warnings.js
+migrate                 state.js
+./node_modules/svelte/src/compiler/migrate:
+index.js
+./node_modules/svelte/src/compiler/phases:
+1-parse         3-transform     css.js          patterns.js
+2-analyze       bindings.js     nodes.js        scope.js
+./node_modules/svelte/src/compiler/phases/1-parse:
+acorn.js                        remove_typescript_nodes.js
+index.js                        state
+read                            utils
+./node_modules/svelte/src/compiler/phases/1-parse/read:
+context.js      expression.js   options.js      script.js       style.js
+./node_modules/svelte/src/compiler/phases/1-parse/state:
+element.js      fragment.js     tag.js          text.js
+./node_modules/svelte/src/compiler/phases/1-parse/utils:
+bracket.js      create.js       entities.js     fuzzymatch.js   html.js
+./node_modules/svelte/src/compiler/phases/2-analyze:
+css             index.js        utils           visitors
+./node_modules/svelte/src/compiler/phases/2-analyze/css:
+css-analyze.js  css-prune.js    css-warn.js     utils.js
+./node_modules/svelte/src/compiler/phases/2-analyze/utils:
+check_graph_for_cycles.js
+./node_modules/svelte/src/compiler/phases/2-analyze/visitors:
+AnimateDirective.js             Literal.js
+ArrowFunctionExpression.js      MemberExpression.js
+AssignmentExpression.js         NewExpression.js
+AttachTag.js                    OnDirective.js
+Attribute.js                    PropertyDefinition.js
+AwaitBlock.js                   RegularElement.js
+AwaitExpression.js              RenderTag.js
+BindDirective.js                SlotElement.js
+CallExpression.js               SnippetBlock.js
+ClassBody.js                    SpreadAttribute.js
+ClassDeclaration.js             SpreadElement.js
+ClassDirective.js               StyleDirective.js
+Component.js                    SvelteBody.js
+ConstTag.js                     SvelteBoundary.js
+DebugTag.js                     SvelteComponent.js
+EachBlock.js                    SvelteDocument.js
+ExportDefaultDeclaration.js     SvelteElement.js
+ExportNamedDeclaration.js       SvelteFragment.js
+ExportSpecifier.js              SvelteHead.js
+ExpressionStatement.js          SvelteSelf.js
+ExpressionTag.js                SvelteWindow.js
+Fragment.js                     TaggedTemplateExpression.js
+FunctionDeclaration.js          TemplateElement.js
+FunctionExpression.js           Text.js
+HtmlTag.js                      TitleElement.js
+Identifier.js                   TransitionDirective.js
+IfBlock.js                      UpdateExpression.js
+ImportDeclaration.js            UseDirective.js
+KeyBlock.js                     VariableDeclarator.js
+LabeledStatement.js             shared
+LetDirective.js
+./node_modules/svelte/src/compiler/phases/2-analyze/visitors/shared:
+a11y                    element.js              snippets.js
+attribute.js            fragment.js             special-element.js
+component.js            function.js             utils.js
+./node_modules/svelte/src/compiler/phases/2-analyze/visitors/shared/a11y:
+constants.js    index.js
+./node_modules/svelte/src/compiler/phases/3-transform:
+client          index.js        shared
+css             server          utils.js
+./node_modules/svelte/src/compiler/phases/3-transform/client:
+transform-client.js     utils.js
+transform-template      visitors
+./node_modules/svelte/src/compiler/phases/3-transform/client/transform-template:
+fix-attribute-casing.js index.js                template.js
+./node_modules/svelte/src/compiler/phases/3-transform/client/visitors:
+AnimateDirective.js             KeyBlock.js
+ArrowFunctionExpression.js      LabeledStatement.js
+AssignmentExpression.js         LetDirective.js
+AttachTag.js                    MemberExpression.js
+Attribute.js                    OnDirective.js
+AwaitBlock.js                   Program.js
+AwaitExpression.js              RegularElement.js
+BinaryExpression.js             RenderTag.js
+BindDirective.js                SlotElement.js
+BlockStatement.js               SnippetBlock.js
+BreakStatement.js               SpreadAttribute.js
+CallExpression.js               SvelteBody.js
+ClassBody.js                    SvelteBoundary.js
+Comment.js                      SvelteComponent.js
+Component.js                    SvelteDocument.js
+ConstTag.js                     SvelteElement.js
+DebugTag.js                     SvelteFragment.js
+EachBlock.js                    SvelteHead.js
+ExportNamedDeclaration.js       SvelteSelf.js
+ExpressionStatement.js          SvelteWindow.js
+ForOfStatement.js               TitleElement.js
+Fragment.js                     TransitionDirective.js
+FunctionDeclaration.js          UpdateExpression.js
+FunctionExpression.js           UseDirective.js
+HtmlTag.js                      VariableDeclaration.js
+Identifier.js                   shared
+IfBlock.js
+./node_modules/svelte/src/compiler/phases/3-transform/client/visitors/shared:
+component.js            events.js               special_element.js
+declarations.js         fragment.js             utils.js
+element.js              function.js
+./node_modules/svelte/src/compiler/phases/3-transform/css:
+index.js
+./node_modules/svelte/src/compiler/phases/3-transform/server:
+transform-server.js     visitors
+./node_modules/svelte/src/compiler/phases/3-transform/server/visitors:
+AssignmentExpression.js Identifier.js           SvelteBoundary.js
+AwaitBlock.js           IfBlock.js              SvelteComponent.js
+AwaitExpression.js      KeyBlock.js             SvelteElement.js
+CallExpression.js       LabeledStatement.js     SvelteFragment.js
+ClassBody.js            MemberExpression.js     SvelteHead.js
+Component.js            Program.js              SvelteSelf.js
+ConstTag.js             PropertyDefinition.js   TitleElement.js
+DebugTag.js             RegularElement.js       UpdateExpression.js
+EachBlock.js            RenderTag.js            VariableDeclaration.js
+ExpressionStatement.js  SlotElement.js          shared
+Fragment.js             SnippetBlock.js
+HtmlTag.js              SpreadAttribute.js
+./node_modules/svelte/src/compiler/phases/3-transform/server/visitors/shared:
+component.js    element.js      utils.js
+./node_modules/svelte/src/compiler/phases/3-transform/shared:
+assignments.js          transform-async.js
+./node_modules/svelte/src/compiler/preprocess:
+decode_sourcemap.js     index.js                replace_in_code.js
+./node_modules/svelte/src/compiler/print:
+index.js
+./node_modules/svelte/src/compiler/utils:
+assert.js                       mapped_code.js
+ast.js                          push_array.js
+builders.js                     sanitize_template_string.js
+compile_diagnostic.js           slot.js
+extract_svelte_ignore.js        string.js
+./node_modules/svelte/src/easing:
+index.js
+./node_modules/svelte/src/events:
+index.js
+./node_modules/svelte/src/internal:
+client                  flags                   server
+disclose-version.js     index.js                shared
+./node_modules/svelte/src/internal/client:
+constants.js            hydratable.js           render.js
+context.js              index.js                runtime.js
+dev                     legacy.js               timing.js
+dom                     loop.js                 validate.js
+error-handling.js       proxy.js                warnings.js
+errors.js               reactivity
+./node_modules/svelte/src/internal/client/dev:
+assign.js       debug.js        hmr.js          ownership.js
+console-log.js  elements.js     inspect.js      tracing.js
+css.js          equality.js     legacy.js       validation.js
+./node_modules/svelte/src/internal/client/dom:
+blocks          elements        legacy          reconciler.js   template.js
+css.js          hydration.js    operations.js   task.js
+./node_modules/svelte/src/internal/client/dom/blocks:
+async.js                each.js                 snippet.js
+await.js                html.js                 svelte-component.js
+boundary.js             if.js                   svelte-element.js
+branches.js             key.js                  svelte-head.js
+css-props.js            slot.js
+./node_modules/svelte/src/internal/client/dom/elements:
+actions.js              class.js                misc.js
+attachments.js          custom-element.js       style.js
+attributes.js           customizable-select.js  transitions.js
+bindings                events.js
+./node_modules/svelte/src/internal/client/dom/elements/bindings:
+document.js     navigator.js    shared.js       universal.js
+input.js        props.js        size.js         window.js
+media.js        select.js       this.js
+./node_modules/svelte/src/internal/client/dom/legacy:
+event-modifiers.js      lifecycle.js            misc.js
+./node_modules/svelte/src/internal/client/reactivity:
+async.js        deriveds.js     equality.js     sources.js      store.js
+batch.js        effects.js      props.js        status.js       utils.js
+./node_modules/svelte/src/internal/flags:
+async.js        index.js        legacy.js       tracing.js
+./node_modules/svelte/src/internal/server:
+abort-signal.js         dev.js                  index.js
+blocks                  errors.js               render-context.js
+context.js              hydratable.js           renderer.js
+crypto.js               hydration.js            warnings.js
+./node_modules/svelte/src/internal/server/blocks:
+html.js         snippet.js
+./node_modules/svelte/src/internal/shared:
+attributes.js   dev.js          utils.js        warnings.js
+clone.js        errors.js       validate.js
+./node_modules/svelte/src/legacy:
+legacy-client.js        legacy-server.js
+./node_modules/svelte/src/motion:
+index.js        spring.js       tweened.js      utils.js
+./node_modules/svelte/src/reactivity:
+create-subscriber.js    map.js                  url-search-params.js
+date.js                 media-query.js          url.js
+index-client.js         reactive-value.js       window
+index-server.js         set.js
+./node_modules/svelte/src/reactivity/window:
+index.js
+./node_modules/svelte/src/server:
+index.js
+./node_modules/svelte/src/store:
+index-client.js index-server.js shared          utils.js
+./node_modules/svelte/src/store/shared:
+index.js
+./node_modules/svelte/src/transition:
+index.js
+./node_modules/svelte/types:
+compiler        index.d.ts      index.d.ts.map
+./node_modules/svelte/types/compiler:
+interfaces.d.ts preprocess.d.ts
+./node_modules/svelte-check:
+LICENSE         README.md       bin             dist            package.json
+./node_modules/svelte-check/bin:
+svelte-check
+./node_modules/svelte-check/dist:
+src
+./node_modules/svelte-check/dist/src:
+index.js                svelte-jsx.d.ts         svelte-shims-v4.d.ts
+svelte-jsx-v4.d.ts      svelte-native-jsx.d.ts  svelte-shims.d.ts
+./node_modules/totalist:
+dist            license         readme.md
+index.d.ts      package.json    sync
+./node_modules/totalist/dist:
+index.js        index.mjs
+./node_modules/totalist/sync:
+index.d.ts      index.js        index.mjs
+./node_modules/typescript:
+LICENSE.txt                     bin
+README.md                       lib
+SECURITY.md                     package.json
+ThirdPartyNoticeText.txt
+./node_modules/typescript/bin:
+tsc             tsserver
+./node_modules/typescript/lib:
+_tsc.js                                 lib.es2021.d.ts
+_tsserver.js                            lib.es2021.full.d.ts
+_typingsInstaller.js                    lib.es2021.intl.d.ts
+cs                                      lib.es2021.promise.d.ts
+de                                      lib.es2021.string.d.ts
+es                                      lib.es2021.weakref.d.ts
+fr                                      lib.es2022.array.d.ts
+it                                      lib.es2022.d.ts
+ja                                      lib.es2022.error.d.ts
+ko                                      lib.es2022.full.d.ts
+lib.d.ts                                lib.es2022.intl.d.ts
+lib.decorators.d.ts                     lib.es2022.object.d.ts
+lib.decorators.legacy.d.ts              lib.es2022.regexp.d.ts
+lib.dom.asynciterable.d.ts              lib.es2022.string.d.ts
+lib.dom.d.ts                            lib.es2023.array.d.ts
+lib.dom.iterable.d.ts                   lib.es2023.collection.d.ts
+lib.es2015.collection.d.ts              lib.es2023.d.ts
+lib.es2015.core.d.ts                    lib.es2023.full.d.ts
+lib.es2015.d.ts                         lib.es2023.intl.d.ts
+lib.es2015.generator.d.ts               lib.es2024.arraybuffer.d.ts
+lib.es2015.iterable.d.ts                lib.es2024.collection.d.ts
+lib.es2015.promise.d.ts                 lib.es2024.d.ts
+lib.es2015.proxy.d.ts                   lib.es2024.full.d.ts
+lib.es2015.reflect.d.ts                 lib.es2024.object.d.ts
+lib.es2015.symbol.d.ts                  lib.es2024.promise.d.ts
+lib.es2015.symbol.wellknown.d.ts        lib.es2024.regexp.d.ts
+lib.es2016.array.include.d.ts           lib.es2024.sharedmemory.d.ts
+lib.es2016.d.ts                         lib.es2024.string.d.ts
+lib.es2016.full.d.ts                    lib.es5.d.ts
+lib.es2016.intl.d.ts                    lib.es6.d.ts
+lib.es2017.arraybuffer.d.ts             lib.esnext.array.d.ts
+lib.es2017.d.ts                         lib.esnext.collection.d.ts
+lib.es2017.date.d.ts                    lib.esnext.d.ts
+lib.es2017.full.d.ts                    lib.esnext.decorators.d.ts
+lib.es2017.intl.d.ts                    lib.esnext.disposable.d.ts
+lib.es2017.object.d.ts                  lib.esnext.error.d.ts
+lib.es2017.sharedmemory.d.ts            lib.esnext.float16.d.ts
+lib.es2017.string.d.ts                  lib.esnext.full.d.ts
+lib.es2017.typedarrays.d.ts             lib.esnext.intl.d.ts
+lib.es2018.asyncgenerator.d.ts          lib.esnext.iterator.d.ts
+lib.es2018.asynciterable.d.ts           lib.esnext.promise.d.ts
+lib.es2018.d.ts                         lib.esnext.sharedmemory.d.ts
+lib.es2018.full.d.ts                    lib.scripthost.d.ts
+lib.es2018.intl.d.ts                    lib.webworker.asynciterable.d.ts
+lib.es2018.promise.d.ts                 lib.webworker.d.ts
+lib.es2018.regexp.d.ts                  lib.webworker.importscripts.d.ts
+lib.es2019.array.d.ts                   lib.webworker.iterable.d.ts
+lib.es2019.d.ts                         pl
+lib.es2019.full.d.ts                    pt-br
+lib.es2019.intl.d.ts                    ru
+lib.es2019.object.d.ts                  tr
+lib.es2019.string.d.ts                  tsc.js
+lib.es2019.symbol.d.ts                  tsserver.js
+lib.es2020.bigint.d.ts                  tsserverlibrary.d.ts
+lib.es2020.d.ts                         tsserverlibrary.js
+lib.es2020.date.d.ts                    typesMap.json
+lib.es2020.full.d.ts                    typescript.d.ts
+lib.es2020.intl.d.ts                    typescript.js
+lib.es2020.number.d.ts                  typingsInstaller.js
+lib.es2020.promise.d.ts                 watchGuard.js
+lib.es2020.sharedmemory.d.ts            zh-cn
+lib.es2020.string.d.ts                  zh-tw
+lib.es2020.symbol.wellknown.d.ts
+./node_modules/typescript/lib/cs:
+diagnosticMessages.generated.json
+./node_modules/typescript/lib/de:
+diagnosticMessages.generated.json
+./node_modules/typescript/lib/es:
+diagnosticMessages.generated.json
+./node_modules/typescript/lib/fr:
+diagnosticMessages.generated.json
+./node_modules/typescript/lib/it:
+diagnosticMessages.generated.json
+./node_modules/typescript/lib/ja:
+diagnosticMessages.generated.json
+./node_modules/typescript/lib/ko:
+diagnosticMessages.generated.json
+./node_modules/typescript/lib/pl:
+diagnosticMessages.generated.json
+./node_modules/typescript/lib/pt-br:
+diagnosticMessages.generated.json
+./node_modules/typescript/lib/ru:
+diagnosticMessages.generated.json
+./node_modules/typescript/lib/tr:
+diagnosticMessages.generated.json
+./node_modules/typescript/lib/zh-cn:
+diagnosticMessages.generated.json
+./node_modules/typescript/lib/zh-tw:
+diagnosticMessages.generated.json
+./node_modules/vite:
+LICENSE.md      bin             dist            index.d.cts     types
+README.md       client.d.ts     index.cjs       package.json
+./node_modules/vite/bin:
+openChrome.applescript  vite.js
+./node_modules/vite/dist:
+client          node            node-cjs
+./node_modules/vite/dist/client:
+client.mjs      env.mjs
+./node_modules/vite/dist/node:
+chunks                  index.d.ts              runtime.js
+cli.js                  index.js                types.d-aGj9QkWt.d.ts
+constants.js            runtime.d.ts
+./node_modules/vite/dist/node/chunks:
+dep-BB45zftN.js dep-BK3b2jBa.js dep-D-7KCb9p.js dep-Dnp7gl8U.js dep-IQS-Za7F.js
+./node_modules/vite/dist/node-cjs:
+publicUtils.cjs
+./node_modules/vite/types:
+customEvent.d.ts        import-meta.d.ts        metadata.d.ts
+hmrPayload.d.ts         importGlob.d.ts         package.json
+hot.d.ts                importMeta.d.ts
+./node_modules/vitefu:
+LICENSE         README.md       package.json    src
+./node_modules/vitefu/src:
+index.cjs       index.d.cts     index.d.ts      index.js        sync.cjs
+./node_modules/zimmerframe:
+LICENSE         README.md       package.json    src             types
+./node_modules/zimmerframe/src:
+index.d.ts      types.d.ts      walk.js
+./node_modules/zimmerframe/types:
+index.d.ts      index.d.ts.map
+./src:
+app.html        lib             routes
+./src/lib:
+components
+./src/lib/components:
+./src/routes:
++layout.js      +page.svelte
+./static:
+favicon.png
